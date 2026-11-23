@@ -1,0 +1,6205 @@
+{
+  "date": "2026-11-24",
+  "generatedAt": "2026-11-23T16:17:37.385Z",
+  "editorMode": "aime",
+  "targetCount": 30,
+  "snapshotPath": "src/data/snapshots/2026-11-24.json",
+  "sourceStatus": [
+    {
+      "source": "github-search",
+      "status": "ok",
+      "fetchedAt": "2026-11-23T16:17:32.353Z",
+      "rawCount": 150,
+      "normalizedCount": 150,
+      "message": "3/3 个查询成功，读取 150 条；已认证",
+      "raw": [
+        {
+          "query": "created:>=2026-11-21 stars:>=5",
+          "status": 200,
+          "count": 50
+        },
+        {
+          "query": "created:>=2026-11-10 stars:>=25",
+          "status": 200,
+          "count": 50
+        },
+        {
+          "query": "pushed:>=2026-11-21 stars:50..5000 archived:false",
+          "status": 200,
+          "count": 50
+        }
+      ]
+    },
+    {
+      "source": "github-trending",
+      "status": "ok",
+      "fetchedAt": "2026-11-23T16:17:32.405Z",
+      "rawCount": 29,
+      "normalizedCount": 29,
+      "message": "2/2 个 GitHub Trending 页面解析成功，读取 29 条；daily 的 stars today 作为页面明确披露的真实短期信号",
+      "raw": [
+        {
+          "period": "daily",
+          "status": 200,
+          "count": 16
+        },
+        {
+          "period": "weekly",
+          "status": 200,
+          "count": 13
+        }
+      ]
+    },
+    {
+      "source": "github-repository",
+      "status": "ok",
+      "fetchedAt": "2026-11-23T16:17:36.863Z",
+      "rawCount": 1,
+      "normalizedCount": 1,
+      "message": "仓库详情 API 可用，已验证 EL4CTEO/fast-anything"
+    }
+  ],
+  "pipelineStats": {
+    "rawCandidateCount": 179,
+    "normalizedCandidateCount": 179,
+    "dedupedCandidateCount": 172,
+    "eligibleCandidateCount": 161,
+    "selectedCount": 0
+  },
+  "candidates": [
+    {
+      "repoName": "ItsNotRexed/Leonida",
+      "url": "https://github.com/itsnotrexed/leonida",
+      "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
+      "stars": 22983,
+      "forks": 1958,
+      "openIssues": 2863,
+      "growth": {
+        "value": 12720,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-20T20:07:13Z",
+      "updatedAt": "2026-11-23T16:17:32Z",
+      "pushedAt": "2026-11-23T16:05:50Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +12720",
+          "新仓约 6423 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "EL4CTEO/fast-anything",
+      "url": "https://github.com/el4cteo/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+      "stars": 2908,
+      "forks": 187,
+      "openIssues": 2,
+      "growth": {
+        "value": 2070,
+        "source": "snapshot"
+      },
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "createdAt": "2026-11-21T14:40:27Z",
+      "updatedAt": "2026-11-23T16:16:51Z",
+      "pushedAt": "2026-11-23T15:47:26Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +2070",
+          "新仓约 1037 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
+      "stars": 8569,
+      "forks": 687,
+      "openIssues": 35,
+      "growth": {
+        "value": 823,
+        "source": "snapshot"
+      },
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "createdAt": "2026-11-16T12:10:36Z",
+      "updatedAt": "2026-11-23T16:12:34Z",
+      "pushedAt": "2026-11-23T16:15:46Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +823",
+          "新仓约 1083 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "XinaTian/MROffice",
+      "url": "https://github.com/xinatian/mroffice",
+      "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "stars": 2722,
+      "forks": 316,
+      "openIssues": 0,
+      "growth": {
+        "value": 664,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "copilot",
+        "cursor",
+        "document-editor",
+        "docx",
+        "embed",
+        "excel",
+        "mcp",
+        "mcp-server",
+        "microsoft-office-alternative",
+        "office-suite",
+        "pdf-editor",
+        "powerpoint",
+        "pptx",
+        "spreadsheet",
+        "word",
+        "xlsx"
+      ],
+      "createdAt": "2026-11-10T17:54:07Z",
+      "updatedAt": "2026-11-23T15:47:51Z",
+      "pushedAt": "2026-11-23T15:43:55Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +664",
+          "新仓约 199 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "omonkeyz/xbox-emulator",
+      "url": "https://github.com/omonkeyz/xbox-emulator",
+      "description": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
+      "stars": 1538,
+      "forks": 94,
+      "openIssues": 78,
+      "growth": {
+        "value": 469,
+        "source": "snapshot"
+      },
+      "language": "Rust",
+      "topics": [],
+      "createdAt": "2026-11-21T08:08:39Z",
+      "updatedAt": "2026-11-23T16:17:03Z",
+      "pushedAt": "2026-11-23T11:58:17Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +469",
+          "新仓约 500 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "simplexai-labs/linger",
+      "url": "https://github.com/simplexai-labs/linger",
+      "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+      "stars": 4126,
+      "forks": 385,
+      "openIssues": 112,
+      "growth": {
+        "value": 436,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "agent-teams",
+        "local-llm",
+        "memory",
+        "personal-agent",
+        "proactive-agent",
+        "proactive-ai"
+      ],
+      "createdAt": "2026-11-10T03:50:38Z",
+      "updatedAt": "2026-11-23T16:14:17Z",
+      "pushedAt": "2026-11-23T16:16:12Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +436",
+          "新仓约 289 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "INK-Q/agy-fast",
+      "url": "https://github.com/ink-q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "stars": 758,
+      "forks": 44,
+      "openIssues": 21,
+      "growth": {
+        "value": 411,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide",
+        "antigravity-plugins",
+        "coding-agent",
+        "context-optimization",
+        "developer-productivity",
+        "developer-tools",
+        "gemini",
+        "google-antigravity",
+        "latency-optimization",
+        "mcp",
+        "mcp-plugin",
+        "mcp-server",
+        "model-context-protocol",
+        "performance",
+        "plugin",
+        "token-optimization"
+      ],
+      "createdAt": "2026-11-19T04:58:46Z",
+      "updatedAt": "2026-11-23T16:15:38Z",
+      "pushedAt": "2026-11-23T16:05:02Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +411",
+          "新仓约 146 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "pithings/unkernel",
+      "url": "https://github.com/pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "stars": 1288,
+      "forks": 65,
+      "openIssues": 13,
+      "growth": {
+        "value": 400,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-11-12T22:06:00Z",
+      "updatedAt": "2026-11-23T16:17:03Z",
+      "pushedAt": "2026-11-23T11:26:49Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +400",
+          "新仓约 112 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "iamajmeena/neonclipping",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+      "stars": 2267,
+      "forks": 137,
+      "openIssues": 18,
+      "growth": {
+        "value": 301,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [
+        "ai-video-clipper",
+        "clipping",
+        "faster-whisper",
+        "ffmpeg",
+        "gameplay-clipper",
+        "local-llm",
+        "ollama",
+        "open-source-video-editor",
+        "opusclip-alternative",
+        "shorts",
+        "twitch-clips",
+        "vertical-video",
+        "video",
+        "whisper",
+        "youtube-shorts-generator",
+        "yt-dlp"
+      ],
+      "createdAt": "2026-11-19T10:00:43Z",
+      "updatedAt": "2026-11-23T16:17:00Z",
+      "pushedAt": "2026-11-23T16:07:41Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +301",
+          "新仓约 453 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Lemxy/WinRust",
+      "url": "https://github.com/lemxy/winrust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 1336,
+      "forks": 77,
+      "openIssues": 26,
+      "growth": {
+        "value": 276,
+        "source": "snapshot"
+      },
+      "language": "Rust",
+      "topics": [],
+      "createdAt": "2026-11-17T14:27:06Z",
+      "updatedAt": "2026-11-23T16:11:46Z",
+      "pushedAt": "2026-11-23T16:05:55Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +276",
+          "新仓约 196 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "R0Y00/Xbox2Windows",
+      "url": "https://github.com/r0y00/xbox2windows",
+      "description": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
+      "stars": 1421,
+      "forks": 143,
+      "openIssues": 60,
+      "growth": {
+        "value": 259,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [
+        "d3d12",
+        "directx-raytracing",
+        "scarlett",
+        "static-recompilation",
+        "windows",
+        "xbox",
+        "xbox-series-x"
+      ],
+      "createdAt": "2026-11-20T17:43:52Z",
+      "updatedAt": "2026-11-23T16:17:13Z",
+      "pushedAt": "2026-11-23T16:17:01Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +259",
+          "新仓约 386 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "leanprover-community/riemann-hypothesis",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis",
+      "description": "Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)",
+      "stars": 782,
+      "forks": 222,
+      "openIssues": 277,
+      "growth": {
+        "value": 257,
+        "source": "snapshot"
+      },
+      "language": "Lean",
+      "topics": [],
+      "createdAt": "2026-11-20T14:47:49Z",
+      "updatedAt": "2026-11-23T16:17:20Z",
+      "pushedAt": "2026-11-23T16:17:32Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +257",
+          "新仓约 206 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "ybblab/Jiumi",
+      "url": "https://github.com/ybblab/jiumi",
+      "description": "揪咪 Jiumi：开源安卓应用行为监测与管理 App，查看权限访问和网络活动。Android app activity & privacy monitor. No root required.",
+      "stars": 1248,
+      "forks": 58,
+      "openIssues": 4,
+      "growth": {
+        "value": 243,
+        "source": "snapshot"
+      },
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app-management",
+        "app-monitoring",
+        "appops",
+        "kotlin",
+        "network-monitoring",
+        "privacy",
+        "shizuku",
+        "wireless-debugging"
+      ],
+      "createdAt": "2026-11-13T16:20:27Z",
+      "updatedAt": "2026-11-23T16:17:15Z",
+      "pushedAt": "2026-11-23T15:27:15Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +243",
+          "新仓约 116 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "ZiChuanLan/freebie-radar",
+      "url": "https://github.com/zichuanlan/freebie-radar",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "stars": 2430,
+      "forks": 389,
+      "openIssues": 0,
+      "growth": {
+        "value": 205,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-11-12T09:08:11Z",
+      "updatedAt": "2026-11-23T16:07:25Z",
+      "pushedAt": "2026-11-23T15:59:19Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +205",
+          "新仓约 202 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "FrigadeHQ/yogurt",
+      "url": "https://github.com/frigadehq/yogurt",
+      "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+      "stars": 3046,
+      "forks": 266,
+      "openIssues": 59,
+      "growth": {
+        "value": 126,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "ai-meeting-assistant",
+        "ai-notetaker",
+        "electron",
+        "granola-alternative",
+        "linux",
+        "llama-cpp",
+        "local-ai",
+        "local-first",
+        "macos",
+        "mcp",
+        "meeting-minutes",
+        "meeting-notes",
+        "offline-first",
+        "open-source",
+        "privacy",
+        "speech-to-text",
+        "transcription",
+        "whisper",
+        "whisper-cpp",
+        "windows"
+      ],
+      "createdAt": "2026-11-10T20:01:01Z",
+      "updatedAt": "2026-11-23T16:04:32Z",
+      "pushedAt": "2026-11-23T16:14:14Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 87,
+        "signals": [
+          "快照实增 +126",
+          "新仓约 224 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "zephyr4123/snug",
+      "url": "https://github.com/zephyr4123/snug",
+      "description": "让远程 Mac 在任意设备上获得原生级体验。专为 UU远程 打造的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make UU Remote native on any device: a dedicated screen for every phone, tablet and computer, with native touch gestures and an App Library.",
+      "stars": 1404,
+      "forks": 111,
+      "openIssues": 17,
+      "growth": {
+        "value": 76,
+        "source": "snapshot"
+      },
+      "language": "Swift",
+      "topics": [
+        "android",
+        "gestures",
+        "ipad",
+        "iphone",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "multi-monitor",
+        "productivity",
+        "remote-control",
+        "remote-desktop",
+        "swift",
+        "swiftui",
+        "tablet",
+        "uu-remote",
+        "virtual-display",
+        "window-management"
+      ],
+      "createdAt": "2026-11-13T03:26:21Z",
+      "updatedAt": "2026-11-23T16:03:44Z",
+      "pushedAt": "2026-11-23T15:49:34Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 43.867505784864306,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 85.9,
+        "signals": [
+          "快照实增 +76",
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "deepseek-ai/chat-demo",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "description": "Chat Demo",
+      "stars": 5338,
+      "forks": 1261,
+      "openIssues": 2,
+      "growth": {
+        "value": 75,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-11-12T08:08:19Z",
+      "updatedAt": "2026-11-23T16:08:21Z",
+      "pushedAt": "2026-11-23T10:14:13Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 43.7354925941051,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 85.7,
+        "signals": [
+          "快照实增 +75",
+          "新仓约 442 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/hut-hzf/ung220z-tool",
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "stars": 2906,
+      "forks": 661,
+      "openIssues": 11,
+      "growth": {
+        "value": 603,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-15T11:16:46Z",
+      "updatedAt": "2026-11-23T16:17:01Z",
+      "pushedAt": "2026-11-22T07:06:43Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 83,
+        "signals": [
+          "快照实增 +603",
+          "新仓约 325 stars/day",
+          "3 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Eynnzerr/TelemetryCleaner",
+      "url": "https://github.com/eynnzerr/telemetrycleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "stars": 2790,
+      "forks": 194,
+      "openIssues": 2,
+      "growth": {
+        "value": 169,
+        "source": "snapshot"
+      },
+      "language": "Kotlin",
+      "topics": [],
+      "createdAt": "2026-11-11T06:25:10Z",
+      "updatedAt": "2026-11-23T16:09:13Z",
+      "pushedAt": "2026-11-23T09:59:34Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 83,
+        "signals": [
+          "快照实增 +169",
+          "新仓约 212 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "CzzzzzzJ/mdldm-maitian",
+      "url": "https://github.com/czzzzzzj/mdldm-maitian",
+      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+      "stars": 1936,
+      "forks": 555,
+      "openIssues": 9,
+      "growth": {
+        "value": 107,
+        "source": "snapshot"
+      },
+      "language": "JavaScript",
+      "topics": [
+        "automation",
+        "chrome-extension",
+        "creator-tools",
+        "dashboard",
+        "feishu",
+        "social-media"
+      ],
+      "createdAt": "2026-11-14T03:59:22Z",
+      "updatedAt": "2026-11-23T16:04:40Z",
+      "pushedAt": "2026-11-23T07:51:11Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 83,
+        "signals": [
+          "快照实增 +107",
+          "新仓约 189 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "siliconjungle/shapeshift-labs-ink-studio",
+      "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
+      "description": "Sculpting, animation and simulation toolkit for pixel-art Gaussian splats",
+      "stars": 1061,
+      "forks": 89,
+      "openIssues": 1,
+      "growth": {
+        "value": 51,
+        "source": "snapshot"
+      },
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-11-16T07:44:00Z",
+      "updatedAt": "2026-11-23T15:44:57Z",
+      "pushedAt": "2026-11-23T15:50:58Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 39.90307802698764,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 81.9,
+        "signals": [
+          "快照实增 +51",
+          "新仓约 131 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Immortal-Protocols/lastbook",
+      "url": "https://github.com/immortal-protocols/lastbook",
+      "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
+      "stars": 2992,
+      "forks": 364,
+      "openIssues": 210,
+      "growth": {
+        "value": 74,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-12T23:49:03Z",
+      "updatedAt": "2026-11-23T16:04:39Z",
+      "pushedAt": "2026-11-23T04:22:24Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 43.601730833471166,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 81.6,
+        "signals": [
+          "快照实增 +74",
+          "新仓约 262 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "haziqahmedqasmi/PeakCut",
+      "url": "https://github.com/haziqahmedqasmi/peakcut",
+      "description": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key.",
+      "stars": 1834,
+      "forks": 564,
+      "openIssues": 58,
+      "growth": {
+        "value": 123,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-14T07:38:20Z",
+      "updatedAt": "2026-11-23T16:15:34Z",
+      "pushedAt": "2026-11-20T13:52:57Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 79,
+        "signals": [
+          "快照实增 +123",
+          "新仓约 182 stars/day",
+          "4 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "AgenticOrgLab/ExecOrchestra",
+      "url": "https://github.com/agenticorglab/execorchestra",
+      "description": "Heterogeneous Resource Routing and Orchestration",
+      "stars": 962,
+      "forks": 20,
+      "openIssues": 4,
+      "growth": {
+        "value": 108,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-12T12:19:20Z",
+      "updatedAt": "2026-11-23T16:05:15Z",
+      "pushedAt": "2026-11-19T06:49:17Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 79,
+        "signals": [
+          "快照实增 +108",
+          "新仓约 81 stars/day",
+          "6 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "apex-compute/ANR",
+      "url": "https://github.com/apex-compute/anr",
+      "description": "Apex Neural Rendering (ANR) by Apex Compute",
+      "stars": 2951,
+      "forks": 67,
+      "openIssues": 48,
+      "growth": {
+        "value": 73,
+        "source": "snapshot"
+      },
+      "language": "C++",
+      "topics": [],
+      "createdAt": "2026-11-11T04:27:17Z",
+      "updatedAt": "2026-11-23T15:19:03Z",
+      "pushedAt": "2026-11-19T12:40:35Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 43.46617355940265,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 77.5,
+        "signals": [
+          "快照实增 +73",
+          "新仓约 223 stars/day",
+          "5 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "joshpuckett/allo",
+      "url": "https://github.com/joshpuckett/allo",
+      "description": "Allo is your friendly neighborhood typeface, free and open source",
+      "stars": 1487,
+      "forks": 40,
+      "openIssues": 7,
+      "growth": {
+        "value": 68,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-15T17:33:42Z",
+      "updatedAt": "2026-11-23T15:54:40Z",
+      "pushedAt": "2026-11-18T07:19:43Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 42.75967119744718,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 76.8,
+        "signals": [
+          "快照实增 +68",
+          "新仓约 171 stars/day",
+          "7 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "sybil-solutions/skill-distill",
+      "url": "https://github.com/sybil-solutions/skill-distill",
+      "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+      "stars": 491,
+      "forks": 45,
+      "openIssues": 0,
+      "growth": {
+        "value": 63,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-21T01:43:00Z",
+      "updatedAt": "2026-11-23T15:40:57Z",
+      "pushedAt": "2026-11-21T03:48:01Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 42,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 76,
+        "signals": [
+          "快照实增 +63",
+          "新仓约 147 stars/day",
+          "4 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "sybil-solutions/inference-optimisation-skill",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "stars": 2080,
+      "forks": 197,
+      "openIssues": 20,
+      "growth": {
+        "value": 226,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "benchmarking",
+        "claude-code",
+        "inference",
+        "llm",
+        "speculative-decoding"
+      ],
+      "createdAt": "2026-11-16T18:40:04Z",
+      "updatedAt": "2026-11-23T16:07:43Z",
+      "pushedAt": "2026-11-16T18:40:08Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 75,
+        "signals": [
+          "快照实增 +226",
+          "新仓约 272 stars/day"
+        ]
+      }
+    },
+    {
+      "repoName": "Noniv/abyssal-garden",
+      "url": "https://github.com/noniv/abyssal-garden",
+      "description": "A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file.",
+      "stars": 2847,
+      "forks": 423,
+      "openIssues": 15,
+      "growth": {
+        "value": 100,
+        "source": "snapshot"
+      },
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-11-12T13:57:34Z",
+      "updatedAt": "2026-11-23T15:58:18Z",
+      "pushedAt": "2026-11-14T17:41:33Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 75,
+        "signals": [
+          "快照实增 +100",
+          "新仓约 241 stars/day"
+        ]
+      }
+    },
+    {
+      "repoName": "n4ze3m/tiny-voca",
+      "url": "https://github.com/n4ze3m/tiny-voca",
+      "description": "A 4.5M-parameter two-voice English text-to-speech model, trained from scratch",
+      "stars": 876,
+      "forks": 105,
+      "openIssues": 2,
+      "growth": {
+        "value": 36,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [
+        "onnx",
+        "text-to-speech",
+        "tts"
+      ],
+      "createdAt": "2026-11-14T16:02:56Z",
+      "updatedAt": "2026-11-23T13:56:55Z",
+      "pushedAt": "2026-11-23T07:35:33Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 36.46617355940265,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 74.5,
+        "signals": [
+          "快照实增 +36",
+          "新仓约 90 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "HybridRobotics/supermimic",
+      "url": "https://github.com/hybridrobotics/supermimic",
+      "description": "Humanoid whole-body motion tracking with one differentiable world model.",
+      "stars": 1979,
+      "forks": 163,
+      "openIssues": 28,
+      "growth": {
+        "value": 52,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-10T10:46:56Z",
+      "updatedAt": "2026-11-23T13:58:27Z",
+      "pushedAt": "2026-11-21T09:53:00Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 40.09544318194239,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 74.1,
+        "signals": [
+          "快照实增 +52",
+          "新仓约 142 stars/day",
+          "4 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Kianuni/Erosion-CN",
+      "url": "https://github.com/kianuni/erosion-cn",
+      "description": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
+      "stars": 2742,
+      "forks": 466,
+      "openIssues": 34,
+      "growth": {
+        "value": 45,
+        "source": "snapshot"
+      },
+      "language": "Swift",
+      "topics": [
+        "apple-intelligence",
+        "esim",
+        "facetime-audio",
+        "ios",
+        "ios-tweaks",
+        "ipados",
+        "mobilegestalt",
+        "sandbox-escape",
+        "sideloading",
+        "swift",
+        "swiftui",
+        "system-customization"
+      ],
+      "createdAt": "2026-11-10T02:37:31Z",
+      "updatedAt": "2026-11-23T16:05:36Z",
+      "pushedAt": "2026-11-19T13:48:22Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 38.66493369239909,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 72.7,
+        "signals": [
+          "快照实增 +45",
+          "新仓约 192 stars/day",
+          "5 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "duwqijlk/muse-protocol",
+      "url": "https://github.com/duwqijlk/muse-protocol",
+      "description": "muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）",
+      "stars": 1776,
+      "forks": 680,
+      "openIssues": 4,
+      "growth": {
+        "value": 26,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-14T01:24:58Z",
+      "updatedAt": "2026-11-23T16:12:03Z",
+      "pushedAt": "2026-11-23T07:36:07Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 33.284212515144276,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 71.3,
+        "signals": [
+          "快照实增 +26",
+          "新仓约 171 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "bookwjitchieni1986/blender-ai-mcp-addon",
+      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "stars": 2763,
+      "forks": 40,
+      "openIssues": 61,
+      "growth": {
+        "value": 23,
+        "source": "snapshot"
+      },
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "createdAt": "2026-11-19T14:43:10Z",
+      "updatedAt": "2026-11-23T15:36:37Z",
+      "pushedAt": "2026-11-22T13:29:36Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 32.094737505048094,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 70.1,
+        "signals": [
+          "快照实增 +23",
+          "新仓约 575 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "chuanqisun/spaceship",
+      "url": "https://github.com/chuanqisun/spaceship",
+      "description": "Steer ideas like a space pilot!",
+      "stars": 1063,
+      "forks": 117,
+      "openIssues": 0,
+      "growth": {
+        "value": 23,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [],
+      "createdAt": "2026-11-16T14:43:45Z",
+      "updatedAt": "2026-11-23T15:10:23Z",
+      "pushedAt": "2026-11-23T08:11:47Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 32.094737505048094,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 70.1,
+        "signals": [
+          "快照实增 +23",
+          "新仓约 136 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "JDhruv14/line-art-animation",
+      "url": "https://github.com/jdhruv14/line-art-animation",
+      "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
+      "stars": 1194,
+      "forks": 172,
+      "openIssues": 4,
+      "growth": {
+        "value": 42,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "claude-skill",
+        "line-art",
+        "svg-animation",
+        "typescript"
+      ],
+      "createdAt": "2026-11-10T09:25:25Z",
+      "updatedAt": "2026-11-23T15:24:31Z",
+      "pushedAt": "2026-11-10T09:25:38Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 37.98385328291469,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 68,
+        "signals": [
+          "快照实增 +42",
+          "新仓约 85 stars/day"
+        ]
+      }
+    },
+    {
+      "repoName": "huggingface/pybot",
+      "url": "https://github.com/huggingface/pybot",
+      "description": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.",
+      "stars": 1137,
+      "forks": 128,
+      "openIssues": 12,
+      "growth": {
+        "value": 39,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-12T11:35:13Z",
+      "updatedAt": "2026-11-23T15:53:06Z",
+      "pushedAt": "2026-11-16T11:07:29Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 37.25349666421154,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 67.3,
+        "signals": [
+          "快照实增 +39",
+          "新仓约 95 stars/day"
+        ]
+      }
+    },
+    {
+      "repoName": "failsafe-security/artex",
+      "url": "https://github.com/failsafe-security/artex",
+      "description": "Source-built, locally bound FailSafe distribution of ARTEX (v0.3.15)",
+      "stars": 947,
+      "forks": 318,
+      "openIssues": 9,
+      "growth": {
+        "value": 22,
+        "source": "snapshot"
+      },
+      "language": "Go",
+      "topics": [],
+      "createdAt": "2026-11-10T12:33:18Z",
+      "updatedAt": "2026-11-23T16:07:52Z",
+      "pushedAt": "2026-11-17T06:08:13Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 31.664933692399092,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 61.7,
+        "signals": [
+          "快照实增 +22",
+          "新仓约 68 stars/day"
+        ]
+      }
+    },
+    {
+      "repoName": "opencoredev/islandcn",
+      "url": "https://github.com/opencoredev/islandcn",
+      "description": "The open-source Dynamic Island for React, installed with shadcn.",
+      "stars": 846,
+      "forks": 67,
+      "openIssues": 1,
+      "growth": {
+        "value": 8,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [
+        "dynamic-island",
+        "nextjs",
+        "react",
+        "shadcn",
+        "typescript",
+        "ui-components"
+      ],
+      "createdAt": "2026-11-13T11:50:50Z",
+      "updatedAt": "2026-11-23T15:27:52Z",
+      "pushedAt": "2026-11-21T14:25:09Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 22.189475010096185,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 60.2,
+        "signals": [
+          "快照实增 +8",
+          "新仓约 77 stars/day",
+          "3 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "juniordroid/better-discord-client",
+      "url": "https://github.com/juniordroid/better-discord-client",
+      "description": "Better Discord Client: Remastered Desktop Experience for Modders",
+      "stars": 340,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:05:46Z",
+      "updatedAt": "2026-11-22T14:36:00Z",
+      "pushedAt": "2026-11-23T10:29:14Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "darthvader097br-ctrl/acronis-standalone-bundle",
+      "url": "https://github.com/darthvader097br-ctrl/acronis-standalone-bundle",
+      "description": "Acronis Bundle: Modular Desktop Suite for Integrated System Management",
+      "stars": 340,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "acronis-crack-2026",
+        "acronis-cracked",
+        "acronis-download-2026",
+        "acronis-download-free",
+        "acronis-free-2026",
+        "acronis-free-download",
+        "acronis-free-setup",
+        "acronis-guide",
+        "acronis-setup",
+        "acronis-setupper",
+        "crack-acronis",
+        "free-acronis"
+      ],
+      "createdAt": "2026-11-21T12:34:08Z",
+      "updatedAt": "2026-11-22T14:36:06Z",
+      "pushedAt": "2026-11-23T10:28:51Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "vinujak/phantom-blade-zero-modifier",
+      "url": "https://github.com/vinujak/phantom-blade-zero-modifier",
+      "description": "Phantom Blade Zero Modifier: God Mode, Infinite Health, One-Hit Kill Trainer for Windows",
+      "stars": 340,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "overlay",
+        "phantom-blade-zero",
+        "phantom-blade-zero-2026",
+        "phantom-blade-zero-mod",
+        "phantom-blade-zero-mod-menu",
+        "phantom-blade-zero-trainer",
+        "windows"
+      ],
+      "createdAt": "2026-11-21T15:49:27Z",
+      "updatedAt": "2026-11-22T14:35:53Z",
+      "pushedAt": "2026-11-23T10:30:16Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 123 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Dhruv2710-hub/cellebrite-ufed",
+      "url": "https://github.com/dhruv2710-hub/cellebrite-ufed",
+      "description": "Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run",
+      "stars": 340,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "cellebrite",
+        "cellebrite-2026",
+        "cellebrite-crack",
+        "cellebrite-free",
+        "cellebrite-setup",
+        "cellebrite-ufed",
+        "cellebrite-ufed-2026",
+        "cellebrite-ufed-cracked",
+        "cellebrite-ufed-free",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:14:54Z",
+      "updatedAt": "2026-11-22T14:35:48Z",
+      "pushedAt": "2026-11-23T11:29:45Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 119 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "dillithdillith4-cell/autodesk-cfd",
+      "url": "https://github.com/dillithdillith4-cell/autodesk-cfd",
+      "description": "Autodesk CFD Desktop Setup: Full Computational Fluid Dynamics Toolkit",
+      "stars": 340,
+      "forks": 1,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "cfd-simulation",
+        "cfd-toolbox",
+        "cfdtool-toolbox",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:02:41Z",
+      "updatedAt": "2026-11-22T14:35:51Z",
+      "pushedAt": "2026-11-23T14:06:33Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Adabi0304/studioonepro7-release",
+      "url": "https://github.com/adabi0304/studioonepro7-release",
+      "description": "Studioonepro7 Release: Complete Desktop Suite with All Features Included",
+      "stars": 339,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "presonus-2026",
+        "presonus-studio-one-pro",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T17:13:14Z",
+      "updatedAt": "2026-11-22T14:36:15Z",
+      "pushedAt": "2026-11-23T12:10:43Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 126 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Urvee003/bloxshade-for-roblox",
+      "url": "https://github.com/urvee003/bloxshade-for-roblox",
+      "description": "BloxShade for Roblox: Desktop Enhancement Suite with Shader Controls",
+      "stars": 339,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:07:03Z",
+      "updatedAt": "2026-11-22T14:36:21Z",
+      "pushedAt": "2026-11-23T10:29:14Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "yrf15gamin-pixel/ashampoo-winoptimizer-pro",
+      "url": "https://github.com/yrf15gamin-pixel/ashampoo-winoptimizer-pro",
+      "description": "Ashampoo WinOptimizer Pro: Advanced Windows Tuning and System Optimization Suite",
+      "stars": 339,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "ashampoo-gmbh",
+        "ashampoo-uninstaller-install-setup-windows-2026",
+        "ashampoo-winoptimizer-system-clea",
+        "ashampoo-winoptimizer-windows",
+        "automation",
+        "clean-up",
+        "developer-tools",
+        "download-ashampoo-powerup",
+        "driver-easy-pro-pc-drivers",
+        "hardware-detection-windows",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "startup-manager-windows",
+        "unattended-uninstall",
+        "uninstall-utility",
+        "utility",
+        "windows-optimization-utility",
+        "windows-pc-driver-maintenance"
+      ],
+      "createdAt": "2026-11-21T13:00:47Z",
+      "updatedAt": "2026-11-22T14:36:25Z",
+      "pushedAt": "2026-11-23T11:50:33Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "CertificateVerfication/chimera-utility",
+      "url": "https://github.com/certificateverfication/chimera-utility",
+      "description": "Chimera Utility: Unified Desktop Toolchain for System Management and Workflow",
+      "stars": 339,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "chimera",
+        "chimera-framework",
+        "chimera-linux",
+        "chimera-meta-world",
+        "chimera-tool-pro",
+        "chimera-tool-pro-spark",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:16:10Z",
+      "updatedAt": "2026-11-22T14:36:27Z",
+      "pushedAt": "2026-11-23T11:39:08Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 49,
+        "signals": [
+          "快照实增 +1",
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/claude-bughunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": 19188,
+      "forks": 2075,
+      "growth": {
+        "value": 2251,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +2251"
+        ]
+      }
+    },
+    {
+      "repoName": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/xiaoyouchr/ghost-downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "stars": 16062,
+      "forks": 968,
+      "growth": {
+        "value": 1238,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +1238"
+        ]
+      }
+    },
+    {
+      "repoName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "stars": 207611,
+      "forks": 10850,
+      "growth": {
+        "value": 993,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +993"
+        ]
+      }
+    },
+    {
+      "repoName": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 112 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "stars": 4660,
+      "forks": 295,
+      "growth": {
+        "value": 941,
+        "source": "snapshot"
+      },
+      "language": "Shell",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +941"
+        ]
+      }
+    },
+    {
+      "repoName": "HKUDS/CLI-Anything",
+      "url": "https://github.com/hkuds/cli-anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars": 63354,
+      "forks": 5754,
+      "growth": {
+        "value": 907,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +907"
+        ]
+      }
+    },
+    {
+      "repoName": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 69311,
+      "forks": 9051,
+      "growth": {
+        "value": 902,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +902"
+        ]
+      }
+    },
+    {
+      "repoName": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": 73251,
+      "forks": 6469,
+      "growth": {
+        "value": 848,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +848"
+        ]
+      }
+    },
+    {
+      "repoName": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/affine",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "stars": 77203,
+      "forks": 5657,
+      "growth": {
+        "value": 633,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +633"
+        ]
+      }
+    },
+    {
+      "repoName": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "stars": 10097,
+      "forks": 887,
+      "growth": {
+        "value": 594,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +594"
+        ]
+      }
+    },
+    {
+      "repoName": "Tracer-Cloud/opensre",
+      "url": "https://github.com/tracer-cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "stars": 14696,
+      "forks": 1982,
+      "growth": {
+        "value": 488,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +488"
+        ]
+      }
+    },
+    {
+      "repoName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 18722,
+      "forks": 2034,
+      "growth": {
+        "value": 441,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +441"
+        ]
+      }
+    },
+    {
+      "repoName": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "stars": 32467,
+      "forks": 2553,
+      "growth": {
+        "value": 434,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +434"
+        ]
+      }
+    },
+    {
+      "repoName": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "stars": 12166,
+      "forks": 1506,
+      "growth": {
+        "value": 432,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +432"
+        ]
+      }
+    },
+    {
+      "repoName": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/googlechrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "stars": 10447,
+      "forks": 822,
+      "growth": {
+        "value": 380,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +380"
+        ]
+      }
+    },
+    {
+      "repoName": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "stars": 14619,
+      "forks": 1441,
+      "growth": {
+        "value": 322,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +322"
+        ]
+      }
+    },
+    {
+      "repoName": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "stars": 17491,
+      "forks": 1540,
+      "growth": {
+        "value": 244,
+        "source": "snapshot"
+      },
+      "language": "Ruby",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +244"
+        ]
+      }
+    },
+    {
+      "repoName": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "stars": 21332,
+      "forks": 2167,
+      "growth": {
+        "value": 224,
+        "source": "snapshot"
+      },
+      "language": "TypeScript",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +224"
+        ]
+      }
+    },
+    {
+      "repoName": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "stars": 7935,
+      "forks": 1514,
+      "growth": {
+        "value": 217,
+        "source": "snapshot"
+      },
+      "language": "Python",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +217"
+        ]
+      }
+    },
+    {
+      "repoName": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars": 12231,
+      "forks": 3673,
+      "growth": {
+        "value": 205,
+        "source": "snapshot"
+      },
+      "language": "C++",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +205"
+        ]
+      }
+    },
+    {
+      "repoName": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "stars": 33008,
+      "forks": 8393,
+      "growth": {
+        "value": 194,
+        "source": "snapshot"
+      },
+      "language": "C",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 45,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 45,
+        "signals": [
+          "快照实增 +194"
+        ]
+      }
+    },
+    {
+      "repoName": "AFK-surf/xnulinux",
+      "url": "https://github.com/afk-surf/xnulinux",
+      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "stars": 1339,
+      "forks": 50,
+      "openIssues": 1,
+      "language": "Objective-C++",
+      "topics": [],
+      "createdAt": "2026-11-20T10:18:31Z",
+      "updatedAt": "2026-11-23T16:17:28Z",
+      "pushedAt": "2026-11-23T15:01:14Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 336 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+      "stars": 370,
+      "forks": 24,
+      "openIssues": 27,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "cli",
+        "codex",
+        "cursor",
+        "devsecops",
+        "mcp",
+        "osv",
+        "owasp",
+        "rust",
+        "sast",
+        "secret-scanning",
+        "secrets",
+        "security",
+        "security-scanner",
+        "sql-injection",
+        "vulnerability",
+        "vulnerability-scanner",
+        "xss"
+      ],
+      "createdAt": "2026-11-22T16:44:10Z",
+      "updatedAt": "2026-11-23T16:13:28Z",
+      "pushedAt": "2026-11-23T13:13:09Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 215 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "icitycode/capcut-for-windows",
+      "url": "https://github.com/icitycode/capcut-for-windows",
+      "description": "CapCut for Windows: Visual Video Editing and Screen Recording Workflow",
+      "stars": 356,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "capcut-activated",
+        "capcut-crack-2026",
+        "capcut-cracked-2026",
+        "capcut-exe",
+        "capcut-for-free",
+        "capcut-free-2026",
+        "capcut-tiktok",
+        "capcut-videocreator",
+        "capcut-videoeditor",
+        "capcut-windows10",
+        "capcut-windows11",
+        "developer-tools",
+        "effectrs-library",
+        "open-source",
+        "premium-enabler",
+        "python",
+        "scripts",
+        "software-engineering",
+        "video-capcut"
+      ],
+      "createdAt": "2026-11-21T13:11:07Z",
+      "updatedAt": "2026-11-23T15:57:42Z",
+      "pushedAt": "2026-11-23T11:46:49Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 124 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Redwannn/avid-media-composer",
+      "url": "https://github.com/redwannn/avid-media-composer",
+      "description": "Avid Media Composer Alternative Access Tool - Streamlined Desktop Setup and Runtime Configuration",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "avid-media-composer",
+        "avid-media-composer-14",
+        "avid-media-composer-download",
+        "avid-media-composer-editing-workflow",
+        "avid-media-composer-media-management",
+        "avid-media-composer-settings-setup",
+        "avid-media-composer-tutorial",
+        "avid-media-composer-ultimate-download",
+        "avid-media-composer-ultimate-features",
+        "avid-media-composer-ultimate-review",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:04:14Z",
+      "updatedAt": "2026-11-22T08:59:16Z",
+      "pushedAt": "2026-11-23T11:50:33Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "eastspaper6-cmyk/ninjatrader-bot",
+      "url": "https://github.com/eastspaper6-cmyk/ninjatrader-bot",
+      "description": "Community-Driven NinjaTrader Bot for Discord and Telegram with Rich",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "ninjatrader",
+        "ninjatrader-8",
+        "ninjatrader-addon",
+        "ninjatrader-indicators",
+        "open-source",
+        "python",
+        "scripts",
+        "snipe-run",
+        "software-engineering",
+        "system",
+        "trade-copier",
+        "utility",
+        "whale-tracker",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T15:33:26Z",
+      "updatedAt": "2026-11-22T09:05:59Z",
+      "pushedAt": "2026-11-23T10:30:08Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 122 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "youssefco1999-hash/aiseesoft-launch-pro",
+      "url": "https://github.com/youssefco1999-hash/aiseesoft-launch-pro",
+      "description": "Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "aiseesoft-fonelab-for-ios",
+        "aiseesoft-fonelab-for-whatsapp-recovery",
+        "automation",
+        "desktop",
+        "detector-de-silencio-en-radioboss",
+        "developer-tools",
+        "glarysoft-malware-hunter-recommendations",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T12:59:33Z",
+      "updatedAt": "2026-11-22T09:06:34Z",
+      "pushedAt": "2026-11-23T11:26:38Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "pravinak1188-design/ashampoo-uninstaller",
+      "url": "https://github.com/pravinak1188-design/ashampoo-uninstaller",
+      "description": "Ashampoo Uninstaller: Deep Application and System Cleanup for Desktop",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "ashampoo-gmbh",
+        "ashampoo-uninstaller-install-setup-windows-2026",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "uninstall-utility",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T12:57:58Z",
+      "updatedAt": "2026-11-22T09:08:38Z",
+      "pushedAt": "2026-11-23T10:29:40Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "hariachayan5-dotcom/sp-flash-tool",
+      "url": "https://github.com/hariachayan5-dotcom/sp-flash-tool",
+      "description": "SP Flash Tool: command-line setup and configuration utility for supported MediaTek devices",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "mediatek-2026",
+        "mediatek-flash",
+        "mediatek-flash-2026",
+        "mediatek-sp-flash-tool",
+        "mtk-flash-tool-windows-install",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "sp-flash-tool-download-mediatek",
+        "sp-flash-tool-scatter-file-frp-2026",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T17:13:58Z",
+      "updatedAt": "2026-11-22T09:06:13Z",
+      "pushedAt": "2026-11-23T10:30:33Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "cr4zyp4ul/quicken-deluxe",
+      "url": "https://github.com/cr4zyp4ul/quicken-deluxe",
+      "description": "Quicken Deluxe: Comprehensive Desktop Financial Management with Budgeting and Reporting",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "developer-tools",
+        "free-quicken-download",
+        "open-source",
+        "python",
+        "quicken",
+        "quicken-2026",
+        "quicken-classic-download",
+        "quicken-classic-premier-download",
+        "quicken-deluxe-2013-download",
+        "quicken-deluxe-download",
+        "quicken-install-setup-windows-2026-finance",
+        "quicken-premier",
+        "quicken-premier-2026",
+        "quicken-premier-download",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T17:08:58Z",
+      "updatedAt": "2026-11-22T09:17:03Z",
+      "pushedAt": "2026-11-23T10:30:26Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Yummy2288/fonetrans-desktop-utility",
+      "url": "https://github.com/yummy2288/fonetrans-desktop-utility",
+      "description": "FoneTrans Desktop Utility: Complete Data Transfer and Device Management Suite",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "fonnte",
+        "iphone-file-transfer",
+        "manage-ios-devices",
+        "open-source",
+        "phone-tool",
+        "phonetrans",
+        "phonetrans-free",
+        "phonetrans-installer",
+        "phonetrans-windows",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T14:06:16Z",
+      "updatedAt": "2026-11-22T09:01:01Z",
+      "pushedAt": "2026-11-23T11:49:28Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 119 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "drillryte/easy-worship",
+      "url": "https://github.com/drillryte/easy-worship",
+      "description": "Easy Worship Desktop: Streamlined Presentation and Service Planning Software",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "church-presentation",
+        "desktop",
+        "developer-tools",
+        "easyworship",
+        "easyworship-pro",
+        "open-source",
+        "praise-worship",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app",
+        "worship",
+        "worship-lyrics"
+      ],
+      "createdAt": "2026-11-21T13:41:52Z",
+      "updatedAt": "2026-11-22T09:07:21Z",
+      "pushedAt": "2026-11-23T10:29:42Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 119 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Gobjb/directory-opus-launch",
+      "url": "https://github.com/gobjb/directory-opus-launch",
+      "description": "Directory Opus Launch: Advanced Desktop File Management and Workflow Orchestration",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "directory-opus",
+        "directory-opus-crack-2026",
+        "directory-opus-for-win",
+        "directory-opus-free",
+        "directory-opus-free-2026",
+        "directory-opus-setup",
+        "open-source",
+        "opus-2026",
+        "opus-crack",
+        "opus-cracked",
+        "opus-free",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:29:26Z",
+      "updatedAt": "2026-11-22T09:15:01Z",
+      "pushedAt": "2026-11-23T11:25:54Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Daax116/startall-back-utility",
+      "url": "https://github.com/daax116/startall-back-utility",
+      "description": "Startall Back Utility: Desktop Manager with Interface Customization",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "start-menu",
+        "startallback",
+        "startallback-pro",
+        "startallback-pro-download",
+        "startallback-pro-edition",
+        "startallback-pro-edition-2026",
+        "startallback-windows-11-start-menu-pro-install",
+        "startisback",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T17:13:40Z",
+      "updatedAt": "2026-11-22T09:05:35Z",
+      "pushedAt": "2026-11-23T15:30:37Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "dongarenikhilit047-star/portfolio-rebalancer",
+      "url": "https://github.com/dongarenikhilit047-star/portfolio-rebalancer",
+      "description": "Portfolio Rebalancer: Configuration and Allocation Management for Desktop Portfolios",
+      "stars": 338,
+      "forks": 0,
+      "openIssues": 0,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "portfolio-rebalancing",
+        "python",
+        "rebalancer",
+        "rebalancing",
+        "rebalancing-bot",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T16:00:04Z",
+      "updatedAt": "2026-11-22T09:07:16Z",
+      "pushedAt": "2026-11-23T13:53:32Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 123 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "rockford007/xyplorer-file-manager",
+      "url": "https://github.com/rockford007/xyplorer-file-manager",
+      "description": "XYplorer File Manager: Advanced Tabbed Browsing Dual-Pane Workflow for Desktop",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app",
+        "xyplorer-crack-2026",
+        "xyplorer-cracked-2026",
+        "xyplorer-for-free",
+        "xyplorer-for-windows",
+        "xyplorer-for-windows-free",
+        "xyplorer-free-2026",
+        "xyplorer-free-crack",
+        "xyplorer-github",
+        "xyplorer-install-2026",
+        "xyplorer-setup-2026"
+      ],
+      "createdAt": "2026-11-21T17:20:56Z",
+      "updatedAt": "2026-11-22T09:02:25Z",
+      "pushedAt": "2026-11-23T15:28:50Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "official00shivansh-eng/ultra-iso",
+      "url": "https://github.com/official00shivansh-eng/ultra-iso",
+      "description": "Ultra ISO: Desktop Disc Image Authoring, Mounting, and Conversion Toolkit",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "iso-editor",
+        "iso-image",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "ultraiso-2026",
+        "ultraiso-download-windows",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T17:16:55Z",
+      "updatedAt": "2026-11-22T08:57:53Z",
+      "pushedAt": "2026-11-23T10:30:44Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "aathreynair22-bit/wifi-password-tester",
+      "url": "https://github.com/aathreynair22-bit/wifi-password-tester",
+      "description": "WiFi Credential Strength Auditor: PowerShell Brute-Force Tester for Wireless Networks",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [],
+      "createdAt": "2026-11-21T17:21:30Z",
+      "updatedAt": "2026-11-22T09:04:07Z",
+      "pushedAt": "2026-11-23T10:30:45Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Buntee-tech/exitlag-utility",
+      "url": "https://github.com/buntee-tech/exitlag-utility",
+      "description": "ExitLag Utility: Desktop Network Optimization and Route Management Console",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "exit-lag-exploit",
+        "exit-lag-free-2026",
+        "exitlag-2026-bypass",
+        "exitlag-2026-download",
+        "exitlag-abuse",
+        "exitlag-exploit",
+        "exitlag-patched",
+        "itlag",
+        "lag-reduction",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:44:50Z",
+      "updatedAt": "2026-11-22T09:05:29Z",
+      "pushedAt": "2026-11-23T10:29:44Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 119 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "gaichayoubb-hub/directory-opus-utility",
+      "url": "https://github.com/gaichayoubb-hub/directory-opus-utility",
+      "description": "Directory Opus utility setup: opinionated desktop config, no guesswork",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "directory-opus",
+        "directory-opus-crack-2026",
+        "directory-opus-for-win",
+        "directory-opus-free",
+        "directory-opus-free-2026",
+        "directory-opus-setup",
+        "open-source",
+        "opus-2026",
+        "opus-crack",
+        "opus-cracked",
+        "opus-free",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:28:55Z",
+      "updatedAt": "2026-11-22T09:03:26Z",
+      "pushedAt": "2026-11-23T11:51:33Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "ali7080/adobe-air-sdk",
+      "url": "https://github.com/ali7080/adobe-air-sdk",
+      "description": "Adobe AIR SDK: Cross-Platform Desktop App Development with AJAX, HTML, and Flash",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "adobe-air-installer",
+        "adobe-air-setup",
+        "adobe-air-windows",
+        "ajax",
+        "download-adobe-air",
+        "flash",
+        "tools",
+        "windows"
+      ],
+      "createdAt": "2026-11-21T12:50:59Z",
+      "updatedAt": "2026-11-22T09:05:38Z",
+      "pushedAt": "2026-11-23T11:44:47Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 117 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "SELAMUMESHESHA/dxo-photolab-10",
+      "url": "https://github.com/selamumeshesha/dxo-photolab-10",
+      "description": "DxO PhotoLab 10 desktop build alternative access tool with streamlined setup and direct retrieval",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "digital-photography",
+        "dxo-photolab-coupon",
+        "dxo-photolab-discount-code",
+        "dxo-photolab-elite",
+        "dxo-photolab-elite-download",
+        "dxo-photolab-essential",
+        "dxo-photolab-pro-install-windows-raw-editor",
+        "dxo-photolab-sale",
+        "open-source",
+        "pro-photo",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:40:44Z",
+      "updatedAt": "2026-11-22T09:07:22Z",
+      "pushedAt": "2026-11-23T10:29:47Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "ayux777/metatrader-5-bot",
+      "url": "https://github.com/ayux777/metatrader-5-bot",
+      "description": "Community-driven MetaTrader 5 bot for Discord and Telegram, packed with friendly for deskto",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "background-process",
+        "developer-tools",
+        "metatrader5-no-gui",
+        "mt5-api",
+        "mt5-bot",
+        "mt5-ea",
+        "mt5-headless",
+        "mt5-no-gui",
+        "mt5-python",
+        "mt5-run-background",
+        "mt5-stealth",
+        "mt5-stealth-mode",
+        "open-source",
+        "pymt5",
+        "pymt5-application",
+        "python",
+        "scripts",
+        "software-engineering",
+        "xauusd"
+      ],
+      "createdAt": "2026-11-21T15:03:42Z",
+      "updatedAt": "2026-11-22T09:11:32Z",
+      "pushedAt": "2026-11-23T10:30:02Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 121 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "23080960124/ibm-spss-statistics",
+      "url": "https://github.com/23080960124/ibm-spss-statistics",
+      "description": "IBM SPSS Statistics: Feature Set for Advanced Data Analysis",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "analytics-suite",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "ibm-analytics",
+        "ibm-spss",
+        "ibm-spss-install-setup-windows-2026",
+        "ibm-watson-services",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "spss",
+        "spss-2026",
+        "spss-sav",
+        "spss-statistics-2026",
+        "spss-statistics-download",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T14:28:54Z",
+      "updatedAt": "2026-11-22T09:12:38Z",
+      "pushedAt": "2026-11-23T11:26:44Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 120 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "rafiiiakmall-cpu/aida-64-extreme",
+      "url": "https://github.com/rafiiiakmall-cpu/aida-64-extreme",
+      "description": "Aida 64 Extreme: Desktop Hardware Diagnostics and System Profiling Suite",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "aida64",
+        "aida64-extreme-compatibility-check",
+        "aida64-extreme-detailed-reporting",
+        "aida64-extreme-hardware-diagnostics",
+        "aida64-extreme-setup",
+        "aida64-extreme-system-information",
+        "aida64-free-setup",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "pc-diagnostics-windows-platform",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app",
+        "windows-cpu-gpu-status-check",
+        "windows-performance-benchmarking"
+      ],
+      "createdAt": "2026-11-21T12:56:30Z",
+      "updatedAt": "2026-11-22T09:05:11Z",
+      "pushedAt": "2026-11-23T14:06:00Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 117 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "jomicat1989-dotcom/rust-external-trainer-tool",
+      "url": "https://github.com/jomicat1989-dotcom/rust-external-trainer-tool",
+      "description": "Rust External Trainer Tool: Confident Game Enhancement",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "rust-aim-2026",
+        "rust-exploit",
+        "rust-external-2026",
+        "rust-helper-2026",
+        "rust-menu",
+        "rust-mod",
+        "rust-treasures",
+        "rust-wh-2026",
+        "rusthack",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T17:10:50Z",
+      "updatedAt": "2026-11-22T21:11:47Z",
+      "pushedAt": "2026-11-23T10:30:25Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "praseesh369/youtube-ai-video-editing-system",
+      "url": "https://github.com/praseesh369/youtube-ai-video-editing-system",
+      "description": "Storyboard, capture, and animate: an AI editing workflow for YouTube",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "ai-agents",
+        "ai-video-editing",
+        "animation",
+        "claude-design",
+        "design",
+        "motion-graphics",
+        "open-source",
+        "teleprompter",
+        "video-editing",
+        "workflow",
+        "youtube"
+      ],
+      "createdAt": "2026-11-21T17:21:17Z",
+      "updatedAt": "2026-11-22T09:22:52Z",
+      "pushedAt": "2026-11-23T10:30:51Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 125 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "parthivvinod95-blip/clion-desktop",
+      "url": "https://github.com/parthivvinod95-blip/clion-desktop",
+      "description": "Clion Desktop: Plugin Suite and Desktop Integration",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "clion-2026",
+        "clion-download-windows",
+        "cmake-ide",
+        "cpp-ide",
+        "desktop",
+        "developer-tools",
+        "jetbrains-clion",
+        "jetbrains-clion-install-setup-2026",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:19:23Z",
+      "updatedAt": "2026-11-22T09:20:29Z",
+      "pushedAt": "2026-11-23T11:52:44Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "rahul9350125/photo-commander",
+      "url": "https://github.com/rahul9350125/photo-commander",
+      "description": "My config, my rules: dotfiles and settings for Photo Commander",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "ashampoo-photo-commander-14-review",
+        "ashampoo-photo-commander-14-serial",
+        "ashampoo-photo-commander-15",
+        "ashampoo-photo-commander-17-download",
+        "ashampoo-photo-commander-18",
+        "ashampoo-photo-commander-freeware",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "photo-commander",
+        "photo-commander-2026",
+        "photo-commander-crack",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T15:56:04Z",
+      "updatedAt": "2026-11-22T09:17:07Z",
+      "pushedAt": "2026-11-23T10:30:15Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 122 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "sadiqameen2005-pixel/display-fusion",
+      "url": "https://github.com/sadiqameen2005-pixel/display-fusion",
+      "description": "Display Fusion: Multi-Monitor Desktop Management with Window Snapping and Profile Automation",
+      "stars": 337,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop-tools",
+        "developer-tools",
+        "display-management",
+        "displayfusion",
+        "displayfusion-2026",
+        "displayfusion-multi-monitor-install-windows-2026",
+        "displayfusion-pro",
+        "displayfusion-setup",
+        "dual-monitor",
+        "for-displayfusion-tools",
+        "monitor-profiles",
+        "monitor-setup",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "taskbar-tools",
+        "utility"
+      ],
+      "createdAt": "2026-11-21T13:35:19Z",
+      "updatedAt": "2026-11-22T09:10:36Z",
+      "pushedAt": "2026-11-23T11:44:25Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "cleidsonmachadoalves45-byte/adobe-audition",
+      "url": "https://github.com/cleidsonmachadoalves45-byte/adobe-audition",
+      "description": "Adobe Audition: Professional Desktop Audio Editing and Mastering Workstation",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "acrobat",
+        "adobe-audition",
+        "audio-editing-programs",
+        "audio-editing-windows-platform",
+        "audio-mixing-software",
+        "audition-download-installation-guide",
+        "audition-for-windows",
+        "audition-free",
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "sound-design",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T12:52:48Z",
+      "updatedAt": "2026-11-22T09:00:03Z",
+      "pushedAt": "2026-11-23T14:10:57Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 117 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "purvprajapati2504-design/premiere-pro-video-editor",
+      "url": "https://github.com/purvprajapati2504-design/premiere-pro-video-editor",
+      "description": "Professional Multi-Track Video Editing Suite for Windows with 4K/8K Export",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "4k",
+        "8k",
+        "adobe-acrobat",
+        "creative-cloud",
+        "lumetri",
+        "premiere-pro-mod",
+        "serial-number",
+        "timeline",
+        "video-editing",
+        "video-editor",
+        "windows"
+      ],
+      "createdAt": "2026-11-21T16:04:14Z",
+      "updatedAt": "2026-11-22T08:59:27Z",
+      "pushedAt": "2026-11-23T13:51:54Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 123 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "lebrowndnasty-hash/ai-app-builder",
+      "url": "https://github.com/lebrowndnasty-hash/ai-app-builder",
+      "description": "AI App Builder: Prompt to Full-Stack Next.js Apps with Hosting, Database, Auth, and Multitenancy",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "ai-app-builder",
+        "ai-code-generation",
+        "ai-web-app-builder",
+        "ai-web-builder",
+        "app-builder",
+        "auth",
+        "bolt-alternative",
+        "database",
+        "domain",
+        "fullstack",
+        "hosting",
+        "lovable-alternative",
+        "nextjs",
+        "no-code",
+        "sandbox",
+        "self-hosted",
+        "typescript",
+        "v0-alternative",
+        "vibe-coding"
+      ],
+      "createdAt": "2026-11-21T13:01:04Z",
+      "updatedAt": "2026-11-22T09:00:43Z",
+      "pushedAt": "2026-11-23T10:29:05Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 117 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "maslah44/cinebench-benchmark",
+      "url": "https://github.com/maslah44/cinebench-benchmark",
+      "description": "Cinebench Benchmark Desktop: Component Suite for CPU Performance Testing",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "cinebench",
+        "cinebench-2026",
+        "cinebench-crack",
+        "cinebench-free",
+        "cinebench-r23",
+        "cpu-benchmark",
+        "desktop",
+        "developer-tools",
+        "hardware-optimization",
+        "open-source",
+        "python",
+        "render-score",
+        "render-test",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:16:28Z",
+      "updatedAt": "2026-11-22T09:02:57Z",
+      "pushedAt": "2026-11-23T11:37:42Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "anasarfat2024-ui/adobe-substance-3d",
+      "url": "https://github.com/anasarfat2024-ui/adobe-substance-3d",
+      "description": "Adobe Substance 3D: Professional Desktop Suite for Material Authoring and 3D Texturing Workflows",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "substance",
+        "substance-3d",
+        "substance-3d-painter",
+        "substance-abuse",
+        "substance-designer",
+        "substance-designer-allegorithmic",
+        "substance-painter",
+        "substance-use",
+        "substance3d",
+        "substancedesigner",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T12:51:58Z",
+      "updatedAt": "2026-11-22T09:21:44Z",
+      "pushedAt": "2026-11-23T11:36:47Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 117 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "WezTerp/daemon-pro",
+      "url": "https://github.com/wezterp/daemon-pro",
+      "description": "Daemon Pro: Complete Desktop Setup and Configuration Platform",
+      "stars": 337,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "HTML",
+      "topics": [
+        "automation",
+        "daemon-2026",
+        "daemon-tools",
+        "daemon-tools-install-setup-windows-2026",
+        "daemon-tools-pro-advanced",
+        "daemon-tools-pro-vs-ultra",
+        "daemon-tools-ultra",
+        "daemon-tools-ultra-2026",
+        "daemon-tools-ultra-download",
+        "desktop",
+        "developer-tools",
+        "open-source",
+        "python",
+        "scripts",
+        "software-engineering",
+        "system",
+        "utility",
+        "windows-app"
+      ],
+      "createdAt": "2026-11-21T13:22:28Z",
+      "updatedAt": "2026-11-22T09:06:04Z",
+      "pushedAt": "2026-11-23T16:03:54Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 42,
+        "signals": [
+          "新仓约 118 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "rivet-dev/open-orange",
+      "url": "https://github.com/rivet-dev/open-orange",
+      "description": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
+      "stars": 708,
+      "forks": 30,
+      "openIssues": 11,
+      "language": "TypeScript",
+      "topics": [
+        "cloudflare",
+        "cloudflare-workers",
+        "durable-objects",
+        "nodejs",
+        "rivet",
+        "self-hosted",
+        "serverless",
+        "sqlite",
+        "typescript",
+        "wrangler"
+      ],
+      "createdAt": "2026-11-12T00:44:12Z",
+      "updatedAt": "2026-11-23T14:19:44Z",
+      "pushedAt": "2026-11-23T14:56:51Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 29.309955338670566,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 41.3,
+        "signals": [
+          "新仓约 57 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "pookjw/HermesEnabler",
+      "url": "https://github.com/pookjw/hermesenabler",
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "stars": 2432,
+      "forks": 202,
+      "growth": {
+        "value": 54,
+        "source": "snapshot"
+      },
+      "language": "Objective-C",
+      "topics": [],
+      "sources": [
+        "github-trending"
+      ],
+      "score": {
+        "snapshotGrowth": 40.46951799467262,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 40.5,
+        "signals": [
+          "快照实增 +54"
+        ]
+      }
+    },
+    {
+      "repoName": "wrong-nebula/hypbr",
+      "url": "https://github.com/wrong-nebula/hypbr",
+      "description": "Hybrid Neural + Exact Periodic Procedural PBR Material Synthesizer (69 calibrated seamless materials + interactive Three.js playground)",
+      "stars": 113,
+      "forks": 6,
+      "openIssues": 1,
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-21T07:09:51Z",
+      "updatedAt": "2026-11-23T09:52:59Z",
+      "pushedAt": "2026-11-23T16:15:37Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 26.09377486653676,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 38.1,
+        "signals": [
+          "新仓约 36 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "stars": 1304,
+      "forks": 125,
+      "openIssues": 0,
+      "language": "Python",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "createdAt": "2026-11-16T19:11:44Z",
+      "updatedAt": "2026-11-23T16:12:34Z",
+      "pushedAt": "2026-11-23T08:03:36Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 38,
+        "signals": [
+          "新仓约 171 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "os6/nospeaker",
+      "url": "https://github.com/os6/nospeaker",
+      "description": "make your macbook's trackpad talk using its haptic motor",
+      "stars": 1115,
+      "forks": 58,
+      "openIssues": 8,
+      "language": "Swift",
+      "topics": [
+        "haptics",
+        "macos",
+        "swift",
+        "trackpad"
+      ],
+      "createdAt": "2026-11-22T12:05:54Z",
+      "updatedAt": "2026-11-23T16:17:05Z",
+      "pushedAt": "2026-11-22T13:14:23Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 38,
+        "signals": [
+          "新仓约 583 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "mit-han-lab/pear",
+      "url": "https://github.com/mit-han-lab/pear",
+      "description": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "stars": 827,
+      "forks": 53,
+      "openIssues": 6,
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-13T17:43:06Z",
+      "updatedAt": "2026-11-23T15:12:37Z",
+      "pushedAt": "2026-11-22T06:25:03Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 38,
+        "signals": [
+          "新仓约 77 stars/day",
+          "3 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "yetanotherbrowser/yab",
+      "url": "https://github.com/yetanotherbrowser/yab",
+      "description": "Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion",
+      "stars": 806,
+      "forks": 87,
+      "openIssues": 991,
+      "language": "Swift",
+      "topics": [],
+      "createdAt": "2026-11-14T23:56:32Z",
+      "updatedAt": "2026-11-23T13:35:09Z",
+      "pushedAt": "2026-11-21T20:04:05Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 38,
+        "signals": [
+          "新仓约 86 stars/day",
+          "3 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "w01fb0ss/PiBot",
+      "url": "https://github.com/w01fb0ss/pibot",
+      "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+      "stars": 487,
+      "forks": 70,
+      "openIssues": 8,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "android",
+        "automation",
+        "chatgpt",
+        "coding-agent",
+        "computer-use",
+        "desktop-app",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "privacy",
+        "self-hosted",
+        "typescript"
+      ],
+      "createdAt": "2026-11-21T06:54:24Z",
+      "updatedAt": "2026-11-23T15:54:17Z",
+      "pushedAt": "2026-11-23T07:55:47Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 38,
+        "signals": [
+          "新仓约 156 stars/day",
+          "2 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "xikhar/papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "stars": 381,
+      "forks": 37,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2026-11-21T00:29:56Z",
+      "updatedAt": "2026-11-23T16:17:27Z",
+      "pushedAt": "2026-11-21T17:37:19Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 8,
+        "crossSource": 0,
+        "total": 38,
+        "signals": [
+          "新仓约 112 stars/day",
+          "3 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "rohanarun/alpoge-rh-replay",
+      "url": "https://github.com/rohanarun/alpoge-rh-replay",
+      "description": "Independent replay of Alpöge’s claimed RH proof. Claim Lean modules and submit reproducible evidence.",
+      "stars": 82,
+      "forks": 95,
+      "openIssues": 4960,
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-20T16:01:19Z",
+      "updatedAt": "2026-11-23T10:11:07Z",
+      "pushedAt": "2026-11-23T16:15:01Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 22.57755299079665,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 34.6,
+        "signals": [
+          "新仓约 22 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "boringmarketer/boring-marketing-skills",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+      "stars": 806,
+      "forks": 282,
+      "openIssues": 2,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "copywriting",
+        "local-seo",
+        "marketing",
+        "seo"
+      ],
+      "createdAt": "2026-11-16T15:09:46Z",
+      "updatedAt": "2026-11-23T14:46:04Z",
+      "pushedAt": "2026-11-17T22:53:58Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 34,
+        "signals": [
+          "新仓约 104 stars/day",
+          "7 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "mankidev/antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "stars": 762,
+      "forks": 45,
+      "openIssues": 0,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "creative-writing",
+        "creativity",
+        "design",
+        "llm",
+        "naming",
+        "svg",
+        "ui-design"
+      ],
+      "createdAt": "2026-11-14T09:48:23Z",
+      "updatedAt": "2026-11-23T14:59:57Z",
+      "pushedAt": "2026-11-20T17:08:35Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 34,
+        "signals": [
+          "新仓约 76 stars/day",
+          "4 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "sshkeda/minecraft-server-on-orange-cloud",
+      "url": "https://github.com/sshkeda/minecraft-server-on-orange-cloud",
+      "description": "Run a Minecraft Java server entirely on Cloudflare. Sleeps when nobody's playing.",
+      "stars": 413,
+      "forks": 9,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "topics": [
+        "bun",
+        "cloudflare",
+        "cloudflare-containers",
+        "cloudflare-workers",
+        "durable-objects",
+        "effect",
+        "minecraft",
+        "minecraft-server",
+        "papermc",
+        "spectrum",
+        "typescript"
+      ],
+      "createdAt": "2026-11-21T02:36:03Z",
+      "updatedAt": "2026-11-23T15:04:19Z",
+      "pushedAt": "2026-11-21T08:57:40Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 4,
+        "crossSource": 0,
+        "total": 34,
+        "signals": [
+          "新仓约 125 stars/day",
+          "4 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "alpersamur3/asoft-ios-android",
+      "url": "https://github.com/alpersamur3/asoft-ios-android",
+      "description": "iOS 16 in an Android app on a stock, locked phone (QEMU + a native EL0 engine). Companion of ASoftware iOS for Windows.",
+      "stars": 262,
+      "forks": 27,
+      "openIssues": 43,
+      "language": "Java",
+      "topics": [],
+      "createdAt": "2026-11-04T17:22:53Z",
+      "updatedAt": "2026-11-23T15:17:13Z",
+      "pushedAt": "2026-11-23T16:16:12Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 19.192034576136862,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 31.2,
+        "signals": [
+          "新仓约 13 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "AIRzZ90/study-materials-fork",
+      "url": "https://github.com/airzz90/study-materials-fork",
+      "description": "A cross-platform Tauri 2 interface and interaction practice project",
+      "stars": 763,
+      "forks": 1235,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-11-12T10:52:32Z",
+      "updatedAt": "2026-11-23T09:07:44Z",
+      "pushedAt": "2026-11-12T11:06:34Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 30,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 30,
+        "signals": [
+          "新仓约 64 stars/day"
+        ]
+      }
+    },
+    {
+      "repoName": "higurashi-ai/Haru",
+      "url": "https://github.com/higurashi-ai/haru",
+      "description": "Haru: a low-latency, multilingual, full-duplex spoken dialogue model",
+      "stars": 738,
+      "forks": 70,
+      "openIssues": 10,
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-11-12T11:15:42Z",
+      "updatedAt": "2026-11-23T13:39:16Z",
+      "pushedAt": "2026-11-13T06:21:17Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 29.860085913863593,
+        "pushedFreshness": 0,
+        "crossSource": 0,
+        "total": 29.9,
+        "signals": [
+          "新仓约 62 stars/day"
+        ]
+      }
+    },
+    {
+      "repoName": "zhaoyang51/vpn-tizi-fanqiang",
+      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "description": "2026 VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控节点（Gemini/Claude Code/Antigravity/Codex GPT） & 全网最便宜",
+      "stars": 65,
+      "forks": 1,
+      "openIssues": 0,
+      "topics": [
+        "ai-tools",
+        "antigravity",
+        "bypass-gfw",
+        "chatgpt",
+        "clash",
+        "clash-verge",
+        "claude",
+        "fanqiang",
+        "jichang",
+        "kexueshangwang",
+        "proxy",
+        "shadowrocket",
+        "ssr",
+        "tizi",
+        "trojan",
+        "v2ray",
+        "vless",
+        "vmess",
+        "vpn",
+        "vpn-2026"
+      ],
+      "createdAt": "2026-11-15T04:00:03Z",
+      "updatedAt": "2026-11-23T16:10:11Z",
+      "pushedAt": "2026-11-23T16:15:02Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 15.024352480213835,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 27,
+        "signals": [
+          "新仓约 7 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "hproxy-com/free-proxy-list",
+      "url": "https://github.com/hproxy-com/free-proxy-list",
+      "description": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+      "stars": 100,
+      "forks": 6,
+      "openIssues": 0,
+      "growth": {
+        "value": 3,
+        "source": "snapshot"
+      },
+      "topics": [
+        "ai-agents",
+        "anonymous-proxy",
+        "free-proxies",
+        "free-proxy",
+        "free-proxy-api",
+        "free-proxy-list",
+        "http-proxy",
+        "https-proxy",
+        "mcp-server",
+        "proxies",
+        "proxy",
+        "proxy-api",
+        "proxy-checker",
+        "proxy-list",
+        "proxy-server",
+        "scraping",
+        "socks4",
+        "socks5",
+        "socks5-proxy",
+        "web-scraping"
+      ],
+      "createdAt": "2026-06-16T18:04:40Z",
+      "updatedAt": "2026-11-23T14:45:04Z",
+      "pushedAt": "2026-11-23T16:17:10Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 14,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 26,
+        "signals": [
+          "快照实增 +3",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "hthoene/plainboard",
+      "url": "https://github.com/hthoene/plainboard",
+      "description": "A team of AI agents that builds your software: you talk to a manager agent, specialised agents build it, and PlainBoard checks and lands the finished work. Self-hosted, started with one command.",
+      "stars": 146,
+      "forks": 14,
+      "openIssues": 9,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "claude-agent-sdk",
+        "docker",
+        "fastapi",
+        "kanban",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "react",
+        "self-hosted"
+      ],
+      "createdAt": "2026-10-29T19:39:26Z",
+      "updatedAt": "2026-11-23T13:11:26Z",
+      "pushedAt": "2026-11-23T16:15:53Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 13.724740819941951,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 25.7,
+        "signals": [
+          "新仓约 6 stars/day",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "solovyov-jenya2004/all_subs",
+      "url": "https://github.com/solovyov-jenya2004/all_subs",
+      "description": "Бесплатные, автообновляемые VPN‑конфигурации для использования при развёртывании белых списков мобильного интернета в Российской Федерации.",
+      "stars": 91,
+      "forks": 5,
+      "openIssues": 0,
+      "growth": {
+        "value": 2,
+        "source": "snapshot"
+      },
+      "topics": [
+        "rf",
+        "ru",
+        "russia",
+        "russian-federation",
+        "sub",
+        "subscription",
+        "vpn",
+        "white-list",
+        "white-lists",
+        "whitelist",
+        "whitelists",
+        "wl"
+      ],
+      "createdAt": "2026-04-26T12:32:22Z",
+      "updatedAt": "2026-11-23T03:22:32Z",
+      "pushedAt": "2026-11-23T16:16:23Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 11.094737505048093,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 23.1,
+        "signals": [
+          "快照实增 +2",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "zloi-user/hideip.me",
+      "url": "https://github.com/zloi-user/hideip.me",
+      "description": "proxy list that updates every 10 minutes",
+      "stars": 517,
+      "forks": 33,
+      "openIssues": 0,
+      "growth": {
+        "value": 1,
+        "source": "snapshot"
+      },
+      "topics": [
+        "free-proxies",
+        "free-proxy",
+        "free-proxy-list",
+        "freeproxy",
+        "freeproxylist",
+        "fresh-proxies",
+        "http-proxy",
+        "https-proxy",
+        "open-proxy",
+        "proxies",
+        "proxies-list",
+        "proxy",
+        "proxy-list",
+        "proxy-lists",
+        "proxy-scraper",
+        "proxy-server",
+        "socks",
+        "socks4",
+        "socks5",
+        "socks5-proxies"
+      ],
+      "createdAt": "2023-07-06T20:20:23Z",
+      "updatedAt": "2026-11-23T14:14:50Z",
+      "pushedAt": "2026-11-23T16:16:54Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 7,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 19,
+        "signals": [
+          "快照实增 +1",
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "dotnet/docs",
+      "url": "https://github.com/dotnet/docs",
+      "description": "This repository contains .NET Documentation.",
+      "stars": 4783,
+      "forks": 6084,
+      "openIssues": 822,
+      "topics": [
+        "csharp",
+        "dotnet",
+        "dotnet-core",
+        "fsharp",
+        "hacktoberfest",
+        "visual-basic"
+      ],
+      "createdAt": "2015-05-19T15:13:32Z",
+      "updatedAt": "2026-11-23T13:39:52Z",
+      "pushedAt": "2026-11-23T16:15:47Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "meta/buck2",
+      "url": "https://github.com/meta/buck2",
+      "description": "Build system, successor to Buck",
+      "stars": 4536,
+      "forks": 426,
+      "openIssues": 422,
+      "language": "Rust",
+      "topics": [],
+      "createdAt": "2022-01-21T20:04:00Z",
+      "updatedAt": "2026-11-22T13:43:43Z",
+      "pushedAt": "2026-11-23T16:17:34Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "FujiwaraChoki/supoclip",
+      "url": "https://github.com/fujiwarachoki/supoclip",
+      "description": "An open-source OpusClip alternative",
+      "stars": 4113,
+      "forks": 981,
+      "openIssues": 128,
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2025-07-28T23:46:45Z",
+      "updatedAt": "2026-11-23T16:16:08Z",
+      "pushedAt": "2026-11-23T16:16:39Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "CVEProject/cvelistV5",
+      "url": "https://github.com/cveproject/cvelistv5",
+      "description": "CVE cache of the official CVE List in CVE JSON 5 format",
+      "stars": 3308,
+      "forks": 674,
+      "openIssues": 52,
+      "topics": [],
+      "createdAt": "2022-02-08T16:11:00Z",
+      "updatedAt": "2026-11-23T11:27:34Z",
+      "pushedAt": "2026-11-23T16:16:02Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "easylist/easylist",
+      "url": "https://github.com/easylist/easylist",
+      "description": "EasyList filter subscription (EasyList, EasyPrivacy, EasyList Cookie, Fanboy's Social/Annoyances/Notifications Blocking List)",
+      "stars": 3221,
+      "forks": 932,
+      "openIssues": 1610,
+      "language": "Adblock Filter List",
+      "topics": [
+        "adblock",
+        "adblock-list",
+        "adblock-plus",
+        "adblocker",
+        "adblocking",
+        "easylist",
+        "filterlist",
+        "ublock",
+        "ublock-origin"
+      ],
+      "createdAt": "2016-05-15T18:01:18Z",
+      "updatedAt": "2026-11-23T15:35:48Z",
+      "pushedAt": "2026-11-23T16:15:38Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "tphakala/birdnet-go",
+      "url": "https://github.com/tphakala/birdnet-go",
+      "description": "Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7 on a Raspberry Pi.",
+      "stars": 2477,
+      "forks": 211,
+      "openIssues": 214,
+      "language": "Go",
+      "topics": [
+        "artificial-intelligence",
+        "audio",
+        "bats",
+        "bioacoustics",
+        "birdnet",
+        "birdnet-pi",
+        "birds",
+        "birdweather",
+        "contributions-welcome",
+        "go",
+        "golang",
+        "linux",
+        "perch",
+        "raspberry-pi",
+        "raspberrypi",
+        "self-hosted",
+        "tensorflow",
+        "wildlife"
+      ],
+      "createdAt": "2023-10-20T15:51:19Z",
+      "updatedAt": "2026-11-23T16:05:34Z",
+      "pushedAt": "2026-11-23T16:14:58Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "jaywcjlove/awesome-swift-macos-apps",
+      "url": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+      "description": "A curated collection of open-source macOS applications built with Swift",
+      "stars": 1824,
+      "forks": 237,
+      "openIssues": 1,
+      "language": "Swift",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "desktop-app",
+        "macos",
+        "macos-app",
+        "macos-application",
+        "macos-menubar",
+        "macos-setup",
+        "macos-swift",
+        "macosx",
+        "open-source-project",
+        "swift",
+        "swift-app",
+        "swift-application",
+        "swift-macros",
+        "swiftui"
+      ],
+      "createdAt": "2024-10-09T07:21:55Z",
+      "updatedAt": "2026-11-23T15:54:12Z",
+      "pushedAt": "2026-11-23T16:17:11Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "NethermindEth/nethermind",
+      "url": "https://github.com/nethermindeth/nethermind",
+      "description": "A robust, high-performance execution client for Ethereum node operators.",
+      "stars": 1634,
+      "forks": 770,
+      "openIssues": 258,
+      "language": "C#",
+      "topics": [
+        "blockchain",
+        "eth",
+        "ethereum",
+        "ethereum-client",
+        "evm"
+      ],
+      "createdAt": "2017-08-23T15:10:51Z",
+      "updatedAt": "2026-11-19T20:36:18Z",
+      "pushedAt": "2026-11-23T16:15:44Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "monosans/proxy-list",
+      "url": "https://github.com/monosans/proxy-list",
+      "description": "Free HTTP, SOCKS4 and SOCKS5 proxy lists, re-checked every hour. Plain text and JSON, sorted fastest first, with response time, exit IP, ASN and geolocation. No signup and no API key.",
+      "stars": 1589,
+      "forks": 194,
+      "openIssues": 0,
+      "topics": [
+        "anonymous-proxy",
+        "free-proxies",
+        "free-proxy",
+        "free-proxy-list",
+        "geolocation",
+        "hourly-updated",
+        "http-proxy",
+        "https-proxy",
+        "json",
+        "open-proxy",
+        "proxies",
+        "proxy",
+        "proxy-checker",
+        "proxy-list",
+        "proxy-scraper",
+        "proxy-server",
+        "socks4",
+        "socks4-proxy",
+        "socks5",
+        "socks5-proxy"
+      ],
+      "createdAt": "2021-06-19T09:55:44Z",
+      "updatedAt": "2026-11-23T12:02:25Z",
+      "pushedAt": "2026-11-23T16:17:06Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "intel/compute-runtime",
+      "url": "https://github.com/intel/compute-runtime",
+      "description": "Intel® Graphics Compute Runtime for oneAPI Level Zero and OpenCL™ Driver",
+      "stars": 1468,
+      "forks": 307,
+      "openIssues": 125,
+      "language": "C++",
+      "topics": [
+        "compute",
+        "gpgpu",
+        "gpu",
+        "intel",
+        "intel-hd-graphics",
+        "opencl"
+      ],
+      "createdAt": "2017-09-29T17:26:43Z",
+      "updatedAt": "2026-11-22T01:51:40Z",
+      "pushedAt": "2026-11-23T16:16:40Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "ai-dynamo/nixl",
+      "url": "https://github.com/ai-dynamo/nixl",
+      "description": "NVIDIA Inference Xfer Library (NIXL)",
+      "stars": 1375,
+      "forks": 536,
+      "openIssues": 279,
+      "language": "C++",
+      "topics": [],
+      "createdAt": "2025-03-05T17:20:28Z",
+      "updatedAt": "2026-11-23T01:00:34Z",
+      "pushedAt": "2026-11-23T16:15:17Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "ubuntu/lightdm",
+      "url": "https://github.com/ubuntu/lightdm",
+      "description": "Display Manager",
+      "stars": 1022,
+      "forks": 180,
+      "openIssues": 241,
+      "language": "C",
+      "topics": [],
+      "createdAt": "2017-09-29T16:24:57Z",
+      "updatedAt": "2026-11-23T14:13:52Z",
+      "pushedAt": "2026-11-23T16:15:46Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "cisagov/vulnrichment",
+      "url": "https://github.com/cisagov/vulnrichment",
+      "description": "A repo to conduct vulnerability enrichment.",
+      "stars": 890,
+      "forks": 120,
+      "openIssues": 8,
+      "topics": [],
+      "createdAt": "2024-04-24T16:15:29Z",
+      "updatedAt": "2026-11-23T14:47:05Z",
+      "pushedAt": "2026-11-23T16:17:23Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "0xDanielLopez/TweetFeed",
+      "url": "https://github.com/0xdaniellopez/tweetfeed",
+      "description": "TweetFeed collects Indicators of Compromise (IOCs) shared by the infosec community at Twitter. Here you will find malicious URLs, domains, IPs, and SHA256/MD5 hashes.",
+      "stars": 702,
+      "forks": 69,
+      "openIssues": 0,
+      "topics": [
+        "blueteam",
+        "malware",
+        "malware-detection",
+        "malware-research",
+        "osint",
+        "phishing",
+        "phishing-attacks",
+        "phishing-detection",
+        "phishing-sites"
+      ],
+      "createdAt": "2021-08-07T16:24:37Z",
+      "updatedAt": "2026-11-20T20:11:49Z",
+      "pushedAt": "2026-11-23T16:15:43Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "contentauth/c2pa-rs",
+      "url": "https://github.com/contentauth/c2pa-rs",
+      "description": "Rust SDK for the core C2PA (Coalition for Content Provenance and Authenticity) specification",
+      "stars": 454,
+      "forks": 208,
+      "openIssues": 321,
+      "language": "Rust",
+      "topics": [
+        "c2pa",
+        "metadata"
+      ],
+      "createdAt": "2022-05-17T20:23:42Z",
+      "updatedAt": "2026-11-23T09:03:34Z",
+      "pushedAt": "2026-11-23T16:16:51Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "cbusifabcap/daily_free_vpn",
+      "url": "https://github.com/cbusifabcap/daily_free_vpn",
+      "description": "分享免费节点、免费机场、付费机场、电报代理、ssr节点、v2ray节点、v2ray订阅、clash节点、clash订阅、shadowrocket订阅、Quantumult X订阅、Clash .NET订阅、小火箭节点、小猫咪节点、免费翻墙、免费科学上网、免费梯子、免费trojan节点、蓝灯、谷歌商店、翻墙梯子、安卓VPN、iphone翻墙节点、iphone vpn、一键翻墙浏览器、节点分享、免费SSR、蓝灯、谷歌商店、V2ary免费节点、代理、proxy代理科学上网、TG代理、电报代理、Telegram代理、ip加速、翻墙软件、socks5、破解VPN、机场推荐、节点订阅、破解VPN",
+      "stars": 444,
+      "forks": 28,
+      "openIssues": 2,
+      "topics": [
+        "clash",
+        "clash-meta",
+        "hy2",
+        "hysteria2",
+        "mihomo",
+        "nekobox",
+        "proxy",
+        "reality",
+        "shadowsocks",
+        "sing-box",
+        "trojan",
+        "tuic",
+        "v2ray",
+        "v2rayng",
+        "vless",
+        "vmess",
+        "vpn",
+        "wireguard",
+        "xray"
+      ],
+      "createdAt": "2026-01-29T03:01:07Z",
+      "updatedAt": "2026-11-23T14:46:40Z",
+      "pushedAt": "2026-11-23T16:15:08Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "influxdata/rskafka",
+      "url": "https://github.com/influxdata/rskafka",
+      "description": "A minimal Rust client for Apache Kafka",
+      "stars": 344,
+      "forks": 49,
+      "openIssues": 19,
+      "language": "Rust",
+      "topics": [],
+      "createdAt": "2022-01-04T08:42:52Z",
+      "updatedAt": "2026-11-19T22:26:39Z",
+      "pushedAt": "2026-11-23T16:17:07Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "MicrosoftEdge/Demos",
+      "url": "https://github.com/microsoftedge/demos",
+      "description": "Web pages and apps used to demo various DevTools, PWA, WebView, Extensions, and Web Platform features of Microsoft Edge",
+      "stars": 335,
+      "forks": 246,
+      "openIssues": 18,
+      "language": "HTML",
+      "topics": [],
+      "createdAt": "2021-11-12T10:32:32Z",
+      "updatedAt": "2026-11-20T22:32:03Z",
+      "pushedAt": "2026-11-23T16:17:12Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "lingeringsound/adblock_auto",
+      "url": "https://github.com/lingeringsound/adblock_auto",
+      "description": "自动合并 Adblock 规则，用于网页广告拦截",
+      "stars": 326,
+      "forks": 14,
+      "openIssues": 1,
+      "language": "Shell",
+      "topics": [
+        "adblock",
+        "adblock-lists",
+        "adblocker-lists",
+        "adguard",
+        "adguard-blocklists",
+        "ublock-filters",
+        "ublock-filters-rules"
+      ],
+      "createdAt": "2023-03-30T03:39:03Z",
+      "updatedAt": "2026-11-23T16:14:51Z",
+      "pushedAt": "2026-11-23T16:16:17Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "romainmarcoux/malicious-ip",
+      "url": "https://github.com/romainmarcoux/malicious-ip",
+      "description": "Aggregation of lists of malicious IP addresses, to be blocked in the WAN > LAN direction, integrated into firewalls: FortiGate, Palo Alto, pfSense, IPtables ...",
+      "stars": 266,
+      "forks": 19,
+      "openIssues": 0,
+      "topics": [
+        "blocklist",
+        "blocklist-aggregator",
+        "blocklists",
+        "botnet",
+        "cyberattack",
+        "firewall",
+        "firewalls",
+        "fortinet",
+        "iptables",
+        "malicious-ips",
+        "paloaltonetworks",
+        "pfsense",
+        "scanner",
+        "shodan",
+        "waf",
+        "webserver"
+      ],
+      "createdAt": "2023-09-19T16:59:23Z",
+      "updatedAt": "2026-11-21T13:10:03Z",
+      "pushedAt": "2026-11-23T16:16:06Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "ProxyScrape/free-proxy-list",
+      "url": "https://github.com/proxyscrape/free-proxy-list",
+      "description": "Free HTTP, HTTPS, SOCKS4 & SOCKS5 proxy list. ~22k proxies across 90+ countries, refreshed every 5 minutes from the ProxyScrape v4 API. TXT, JSON & CSV.",
+      "stars": 237,
+      "forks": 20,
+      "openIssues": 0,
+      "language": "Python",
+      "topics": [
+        "api",
+        "free-proxy",
+        "free-proxy-list",
+        "fresh-proxies",
+        "github-actions",
+        "http",
+        "http-proxy",
+        "https-proxy",
+        "jsdelivr",
+        "proxies",
+        "proxies-list",
+        "proxy",
+        "proxy-list",
+        "proxy-scraper",
+        "proxyscrape",
+        "socks",
+        "socks4",
+        "socks4-proxy",
+        "socks5",
+        "socks5-proxy"
+      ],
+      "createdAt": "2026-05-27T22:07:15Z",
+      "updatedAt": "2026-11-23T11:17:17Z",
+      "pushedAt": "2026-11-23T16:15:19Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "mwakidenis/mwakidenis",
+      "url": "https://github.com/mwakidenis/mwakidenis",
+      "description": "This is my special self updating repository.",
+      "stars": 192,
+      "forks": 7,
+      "openIssues": 0,
+      "language": "CSS",
+      "topics": [
+        "botnet",
+        "css3",
+        "javascipt",
+        "svg-files"
+      ],
+      "createdAt": "2025-02-06T06:30:37Z",
+      "updatedAt": "2026-11-18T02:12:39Z",
+      "pushedAt": "2026-11-23T16:17:15Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "themiralay/Proxy-List-World",
+      "url": "https://github.com/themiralay/proxy-list-world",
+      "description": "ICE Proxy list produces new proxies by collectively scanning the entire open source list in the world. Proxies are updated every 2 - 3 minutes. New Proxy sources will be added day by day. The list is always open source.",
+      "stars": 186,
+      "forks": 14,
+      "openIssues": 4,
+      "topics": [],
+      "createdAt": "2023-12-05T20:42:59Z",
+      "updatedAt": "2026-11-23T14:45:04Z",
+      "pushedAt": "2026-11-23T16:16:22Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "baptistecdr/aria2-extensions",
+      "url": "https://github.com/baptistecdr/aria2-extensions",
+      "description": "Send downloads, links, and torrent files directly to your Aria2 server or Motrix instance.",
+      "stars": 170,
+      "forks": 8,
+      "openIssues": 1,
+      "topics": [
+        "aria2",
+        "aria2-chrome",
+        "aria2-edge",
+        "aria2-extensions",
+        "aria2-firefox",
+        "aria2-safari",
+        "chrome-extension",
+        "edge-extension",
+        "firefox-extension",
+        "motrix",
+        "motrix-chrome",
+        "motrix-edge",
+        "motrix-firefox",
+        "motrix-safari",
+        "safari-extension"
+      ],
+      "createdAt": "2019-10-25T16:20:56Z",
+      "updatedAt": "2026-11-20T17:14:27Z",
+      "pushedAt": "2026-11-23T16:16:45Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "yellowfeather/DbfDataReader",
+      "url": "https://github.com/yellowfeather/dbfdatareader",
+      "description": "DbfDataReader is a small fast .Net Core library for reading dBase, xBase, Clipper and FoxPro database files",
+      "stars": 151,
+      "forks": 65,
+      "openIssues": 9,
+      "language": "C#",
+      "topics": [
+        "clipper",
+        "dbase",
+        "dbf",
+        "foxpro-database-files",
+        "xbase"
+      ],
+      "createdAt": "2016-12-07T17:57:07Z",
+      "updatedAt": "2026-11-20T11:35:08Z",
+      "pushedAt": "2026-11-23T16:17:21Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "IMarkoMC/Tokens",
+      "url": "https://github.com/imarkomc/tokens",
+      "description": "Ok skid + stay mad + cry harder + didn't ask + got ur token lol + don't care",
+      "stars": 129,
+      "forks": 25,
+      "openIssues": 5,
+      "topics": [],
+      "createdAt": "2022-07-23T20:41:43Z",
+      "updatedAt": "2026-11-12T15:48:31Z",
+      "pushedAt": "2026-11-23T16:15:34Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Clear-Capabilities/agentic-security",
+      "url": "https://github.com/clear-capabilities/agentic-security",
+      "description": "Build faster with an Agentic Workforce. Safe, secure, and compliant is now the default.",
+      "stars": 121,
+      "forks": 22,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "topics": [
+        "agentic",
+        "claude",
+        "plugin"
+      ],
+      "createdAt": "2026-05-06T12:18:42Z",
+      "updatedAt": "2026-11-09T14:13:09Z",
+      "pushedAt": "2026-11-23T16:16:04Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "proabiral/Fresh-Resolvers",
+      "url": "https://github.com/proabiral/fresh-resolvers",
+      "description": "List of Hourly Updated Fresh DNS resolvers",
+      "stars": 114,
+      "forks": 19,
+      "openIssues": 1,
+      "growth": {
+        "value": 0,
+        "source": "snapshot"
+      },
+      "topics": [
+        "dns-resolver"
+      ],
+      "createdAt": "2020-11-18T10:40:55Z",
+      "updatedAt": "2026-11-12T16:45:21Z",
+      "pushedAt": "2026-11-23T16:17:21Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "easychen/api2d-js",
+      "url": "https://github.com/easychen/api2d-js",
+      "description": "OpenAI/Api2d pure js sdk 无需node后端直接在浏览器中运行，支持SSE流式输出",
+      "stars": 93,
+      "forks": 18,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "createdAt": "2023-03-15T09:14:26Z",
+      "updatedAt": "2026-10-15T17:32:14Z",
+      "pushedAt": "2026-11-23T16:14:58Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "devlab-group/agent-commerce",
+      "url": "https://github.com/devlab-group/agent-commerce",
+      "description": "Self-hosted, non-custodial gateway between the API you already run and the protocols AI agents use to discover, call and pay for it",
+      "stars": 82,
+      "forks": 5,
+      "openIssues": 8,
+      "language": "TypeScript",
+      "topics": [
+        "a2a",
+        "a2a-protocol",
+        "acp",
+        "agent-commerce",
+        "agent-commerce-protocol",
+        "agent-payments-protocol",
+        "agent-to-agent",
+        "ai-agents",
+        "ap2",
+        "ap2-mandates",
+        "api-gateway",
+        "eip-3009",
+        "machine-payments-protocol",
+        "mcp",
+        "micropayments",
+        "model-context-protocol",
+        "mpp",
+        "non-custodial",
+        "self-hosted",
+        "x402"
+      ],
+      "createdAt": "2026-08-20T15:45:41Z",
+      "updatedAt": "2026-11-22T13:51:04Z",
+      "pushedAt": "2026-11-23T16:15:59Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "conda-forge/feedstocks",
+      "url": "https://github.com/conda-forge/feedstocks",
+      "description": "All conda-forge feedstocks, in one convenient place",
+      "stars": 73,
+      "forks": 40,
+      "openIssues": 0,
+      "topics": [],
+      "createdAt": "2016-01-13T09:09:47Z",
+      "updatedAt": "2026-11-17T07:37:29Z",
+      "pushedAt": "2026-11-23T16:17:12Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "shaheeryasirofficial/SmuggleMyPayload",
+      "url": "https://github.com/shaheeryasirofficial/smugglemypayload",
+      "description": "SmuggleMyPayload generates HTML pages that embed and reconstruct files client-side using JavaScript. The toolkit offers multiple HTML Smuggling techniques, payload encoding options, JavaScript variations, and pre-built HTML templates.",
+      "stars": 58,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Python",
+      "topics": [
+        "adversarial-attacks",
+        "c2-framework",
+        "cybersecurity",
+        "hacking",
+        "html-smuggling",
+        "initial-access",
+        "initial-access-techniques",
+        "red-team-tools",
+        "technology"
+      ],
+      "createdAt": "2026-09-15T11:53:05Z",
+      "updatedAt": "2026-11-09T11:41:26Z",
+      "pushedAt": "2026-11-23T16:17:24Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "powerlive-io/bili-messenger",
+      "url": "https://github.com/powerlive-io/bili-messenger",
+      "description": "Bilibili 舰长私信群发助手",
+      "stars": 57,
+      "forks": 9,
+      "openIssues": 4,
+      "language": "C",
+      "topics": [],
+      "createdAt": "2021-09-04T02:36:52Z",
+      "updatedAt": "2026-11-12T13:57:57Z",
+      "pushedAt": "2026-11-23T16:17:26Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Pushwoosh/pushwoosh-android-sdk",
+      "url": "https://github.com/pushwoosh/pushwoosh-android-sdk",
+      "description": "Pushwoosh Android SDK",
+      "stars": 56,
+      "forks": 46,
+      "openIssues": 1,
+      "language": "Java",
+      "topics": [],
+      "createdAt": "2013-12-25T12:22:47Z",
+      "updatedAt": "2026-10-30T17:09:36Z",
+      "pushedAt": "2026-11-23T16:15:22Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "phax/phive-rules",
+      "url": "https://github.com/phax/phive-rules",
+      "description": "eInvoice Validation rules for the phive engine - for many different countries and jurisdictions",
+      "stars": 55,
+      "forks": 16,
+      "openIssues": 1,
+      "language": "Java",
+      "topics": [
+        "cii",
+        "ebinterface",
+        "ehf",
+        "en16931",
+        "energie-efactuur",
+        "facturae",
+        "fattura-pa",
+        "finvoice",
+        "isdoc",
+        "oioubl",
+        "peppol",
+        "simplerinvoicing",
+        "svefaktura",
+        "ubl",
+        "xrechnung"
+      ],
+      "createdAt": "2020-06-04T20:00:23Z",
+      "updatedAt": "2026-11-21T17:55:35Z",
+      "pushedAt": "2026-11-23T16:17:31Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "Glitch31415/rws",
+      "url": "https://github.com/glitch31415/rws",
+      "description": "Radio Web Services project, which allows internet access over ham radio",
+      "stars": 52,
+      "forks": 3,
+      "openIssues": 0,
+      "topics": [],
+      "createdAt": "2023-02-15T15:45:09Z",
+      "updatedAt": "2026-11-12T17:32:29Z",
+      "pushedAt": "2026-11-23T16:16:55Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    },
+    {
+      "repoName": "vmheaven/VMHeaven.io-Free-Proxy-List",
+      "url": "https://github.com/vmheaven/vmheaven.io-free-proxy-list",
+      "description": "Fresh list of HTTP/S & SOCKS4/SOCKS5 Proxies, Amazon excluded, Updating every 15 minutes!",
+      "stars": 50,
+      "forks": 4,
+      "openIssues": 0,
+      "topics": [
+        "free-proxy",
+        "free-proxy-list",
+        "http",
+        "http-proxy",
+        "https-proxy",
+        "proxies",
+        "proxy",
+        "proxy-api",
+        "proxy-list",
+        "proxy-scraper",
+        "proxy-scraping",
+        "socks4-proxy",
+        "socks5",
+        "socks5-proxy"
+      ],
+      "createdAt": "2025-02-15T19:27:38Z",
+      "updatedAt": "2026-11-23T14:46:39Z",
+      "pushedAt": "2026-11-23T16:15:06Z",
+      "sources": [
+        "github-search"
+      ],
+      "score": {
+        "snapshotGrowth": 0,
+        "trendingGrowth": 0,
+        "newProjectVelocity": 0,
+        "pushedFreshness": 12,
+        "crossSource": 0,
+        "total": 12,
+        "signals": [
+          "1 天内有更新"
+        ]
+      }
+    }
+  ]
+}
